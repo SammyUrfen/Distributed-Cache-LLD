@@ -1,6 +1,7 @@
 # Distributed Cache
 
 Minimal Java implementation of a distributed cache demonstrating routing, node storage, eviction, and cache-miss loading.
+It focuses on the core design using Cache, DistributedCache, CacheNode, and one strategy example.
 
 ![Class Diagram](class-diagram.png)
 
